@@ -91,7 +91,7 @@ A collaborative project aimed at connecting independent hospital systems through
 - Created and recorded the project demonstration.
 
 **Team:** Thapathali Gen Z  
-**Event:** LOCUS Hackathon 2026
+**Event:** LOCUS Hack - A - Week 2027 Hackathon 
 
 ---
 
