@@ -57,6 +57,23 @@ Key features:
 🔗 Repository:
 <a href ="https://github.com/subashrestha063/Client-Request-Management-Automation">Client-Request-Management-Automation</a>
 
+
+## 🚀 Projects I've Contributed To
+
+### Swasthya ID — Patient-Centred Healthcare Interoperability Platform
+
+A collaborative hackathon project developed for LOCUS, designed to connect independent hospital systems through FHIR-based interoperability and patient-controlled medical record sharing.
+
+**My contributions:**
+- Problem identification and research.
+- Frontend development and UI/UX.
+- MVP development coordination.
+- Bilingual patient interface.
+
+**Event:** LOCUS Hackathon  
+**Team:** Thapathali Gen Z  
+**Repository:** [Swasthya ID](https://github.com/iampremacharya/swasthya-id)
+
 ## 📌 Note
 
 This profile reflects my current learning stage.
