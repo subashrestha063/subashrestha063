@@ -1,25 +1,100 @@
-<div align="center">
-  <img height="500" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"  />
+ <div align="center">
+
+<img height="250" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
+
+# Hi 👋, I'm Subash Shrestha
+
+**Computer Engineering Student | Aspiring Software Developer | AI/ML Enthusiast**
+
+📍 Thapathali Campus, IOE, Nepal
+
 </div>
 
+## 💫 About Me
 
-<h1 align="center">Hi 👋, I'm Subash Shrestha</h1> 
+🎓 Third-semester Computer Engineering student at IOE Thapathali Campus.
 
-## 💫 About Me:
-🎓 Computer Engineering Student (1st Semester)<br>📍 Thapathali Campus, Nepal<br>
-### What I’m Currently Learning
+💻 Interested in software development, artificial intelligence, machine learning and workflow automation.
 
-- C Programming (basics, logic building)
-- Computer Engineering fundamentals
-- Workflow automation using Make.com
-- System design and process automation
-- Documentation and project structuring
----
+🚀 I enjoy turning ideas into practical projects, exploring new technologies and learning by building.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+### Currently Learning
+
+- Python, NumPy and Pandas
+- Machine Learning fundamentals
+- Transformers and Attention Mechanisms
+
 
 ---
+
+## 💻 Tech Stack
+
+**Programming & Development**
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Make](https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white)
+
+---
+
+## 🚀 Projects
+
+### 🍪 ByteBake Cookies – Order Automation System
+
+An end-to-end automation system simulating a real bakery workflow.
+
+**Key Features:**
+- Order intake and stock validation
+- Inventory monitoring and low-stock alerts
+- Order lifecycle notifications
+- SLA escalation and recovery
+- Daily sales analytics
+
+🔗 [View Repository](https://github.com/subashrestha063/cookie-order-automation-system)
+
+### 🧩 Client Request Management Automation
+
+A system simulating a freelancing and automation agency workflow.
+
+**Key Features:**
+- Client intake and auto-rejection logic
+- Status and project lifecycle automation
+- Team reminders for pending requests
+- Daily service demand analytics
+
+🔗 [View Repository](https://github.com/subashrestha063/Client-Request-Management-Automation)
+
+---
+
+## 🤝 Projects I've Contributed To
+
+### 🏥 [Swasthya ID](https://github.com/iampremacharya/swasthya-id)
+
+**Patient-Centred Healthcare Interoperability Platform | LOCUS Hackathon**
+
+A collaborative project aimed at connecting independent hospital systems through FHIR-based interoperability, enabling patients to access and share their medical records with appropriate authorization.
+
+**My Contributions:**
+- Helped develop the original concept and shape the project workflow.
+- Participated in feature planning and coordinated development tasks.
+- Worked on AI-assisted implementation and feature integration.
+- Redesigned the patient portal's user interface and user experience.
+- Used Git and GitHub for version control and collaboration.
+- Created and recorded the project demonstration.
+
+**Team:** Thapathali Gen Z  
+**Event:** LOCUS Hackathon 2026
+
+---
+
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=subashrestha063&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
@@ -29,55 +104,10 @@
 
 ---
 
-## 📂 Projects
+## 📌 A Little About My Journey
 
-### 🍪 ByteBake Cookies – Order Automation System
-An end-to-end automation system simulating a real bakery workflow.
+I believe in learning by building, experimenting and improving through real-world projects.
 
-Key features:
-- Order intake & stock validation
-- Inventory monitoring & low-stock alerts
-- Order lifecycle notifications
-- SLA escalation & recovery
-- Daily sales analytics
+I'm still exploring different areas of computer engineering, and every project is an opportunity to learn something new.
 
-🔗 Repository:
-<a href ="https://github.com/subashrestha063/cookie-order-automation-system">Cookie Order Automation System</a>
-
-
-### 🧩 Client Request Management Automation
-A system simulating a freelancing / automation agency workflow.
-
-Key features:
-- Client intake & auto-rejection logic
-- Status & project lifecycle automation
-- Team reminders for pending requests
-- Daily service demand analytics
-
-🔗 Repository:
-<a href ="https://github.com/subashrestha063/Client-Request-Management-Automation">Client-Request-Management-Automation</a>
-
-
-## 🚀 Projects I've Contributed To
-
-### Swasthya ID — Patient-Centred Healthcare Interoperability Platform
-
-A collaborative hackathon project developed for LOCUS, designed to connect independent hospital systems through FHIR-based interoperability and patient-controlled medical record sharing.
-
-**My contributions:**
-- Problem identification and research.
-- Frontend development and UI/UX.
-- MVP development coordination.
-- Bilingual patient interface.
-
-**Event:** LOCUS Hackathon  
-**Team:** Thapathali Gen Z  
-**Repository:** [Swasthya ID](https://github.com/iampremacharya/swasthya-id)
-
-## 📌 Note
-
-This profile reflects my current learning stage.
-I believe in learning by building real projects and improving step by step.
-
-###
-
+**One step at a time. 🚀**
